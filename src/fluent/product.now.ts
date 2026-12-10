@@ -6,6 +6,7 @@ import {
     DecimalColumn,
     BooleanColumn,
     ChoiceColumn,
+    ReferenceColumn,
     Form,
     default_view,
 } from '@servicenow/sdk/core'
@@ -39,6 +40,13 @@ export const x_snc_dm_experim_product = Table({
         price: DecimalColumn({
             label: 'Price',
         }),
+        supplier: ReferenceColumn({
+            label: 'Supplier',
+            referenceTable: 'x_snc_dm_experim_supplier',
+            cascadeRule: 'clear',
+            useReferenceQualifier: 'simple',
+            referenceQual: 'active=true',
+        }),
         active: BooleanColumn({
             label: 'Active',
             default: true,
@@ -63,6 +71,7 @@ Form({
                     leftElements: [
                         { field: 'name', type: 'table_field' },
                         { field: 'sku', type: 'table_field' },
+                        { field: 'supplier', type: 'table_field' },
                     ],
                     rightElements: [
                         { field: 'category', type: 'table_field' },

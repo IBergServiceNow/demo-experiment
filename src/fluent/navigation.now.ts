@@ -57,3 +57,63 @@ export const activeProductsModule = Record({
         order: 300,
     },
 })
+
+export const suppliersModule = Record({
+    $id: Now.ID['module_suppliers'],
+    table: 'sys_app_module',
+    data: {
+        title: 'Suppliers',
+        application: demoExperimentMenu,
+        link_type: 'LIST',
+        name: 'x_snc_dm_experim_supplier',
+        hint: 'Open the list of suppliers',
+        roles: ['admin'],
+        active: true,
+        order: 400,
+    },
+})
+
+export const createSupplierModule = Record({
+    $id: Now.ID['module_supplier_create'],
+    table: 'sys_app_module',
+    data: {
+        title: 'Create New Supplier',
+        application: demoExperimentMenu,
+        link_type: 'NEW',
+        name: 'x_snc_dm_experim_supplier',
+        hint: 'Create a new supplier record',
+        roles: ['admin'],
+        active: true,
+        order: 500,
+    },
+})
+
+export const ordersModule = Record({
+    $id: Now.ID['module_orders'],
+    table: 'sys_app_module',
+    data: {
+        title: 'Orders',
+        application: demoExperimentMenu,
+        link_type: 'LIST',
+        name: 'x_snc_dm_experim_order',
+        hint: 'Open the list of orders',
+        roles: ['admin'],
+        active: true,
+        order: 600,
+    },
+})
+
+export const createOrderModule = Record({
+    $id: Now.ID['module_order_create'],
+    table: 'sys_app_module',
+    data: {
+        title: 'Create New Order',
+        application: demoExperimentMenu,
+        link_type: 'NEW',
+        name: 'x_snc_dm_experim_order',
+        hint: 'Create a new order record',
+        roles: ['admin'],
+        active: true,
+        order: 700,
+    },
+})

@@ -37,6 +37,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '092f406692f74238847bc7770dd07fd0'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '09a4fe5c63504a6eb53101f37f9356f0'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'quantity'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '09bc20dc9d6742308adca226d563738a'
                         key: {
@@ -70,6 +88,15 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '0f24339ceb1a41d9bf30b3f85fae3d9b'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'state'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: '11c5cac56b714eb9a1364fb8772ea86d'
                         key: {
@@ -89,6 +116,44 @@ declare global {
                             }
                             element: '.begin_split'
                             position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '191d68979e3a4989accae04ef42d1ea5'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '1a173c70862443fa89121554c47520da'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'product'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '1b9236c948924a388ef17f2052401664'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'quantity'
                         }
                     },
                     {
@@ -191,6 +256,36 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_dictionary'
+                        id: '394d6c78a8d4415a9a4c4684c42ddbda'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'state'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '3a4ffe3657444393a5e22d61ef22701e'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '40120bdab71f4edfb42753bf69bf3620'
                         key: {
@@ -199,6 +294,81 @@ declare global {
                             value: 'accessory'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '414f67fb28f04868b156cae52c2bdebd'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            caption: 'Order'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '41b74ee38f4847bd97ee08466adabb9b'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'product'
+                            position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_number'
+                        id: '474fe2a3d9464e1bb013e7a6d4c44403'
+                        key: {
+                            category: 'x_snc_dm_experim_order'
+                            prefix: 'ORD'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '475f95c2e5b1421f94c59c23170d7513'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'order_date'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '54519faa193147aaa30dc50947d18fa9'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'quantity'
+                            position: '3'
                         }
                     },
                     {
@@ -243,10 +413,49 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '634ba8fc06c14b4b9aac3ff22cfbbfc7'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'state'
+                            position: '5'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '64afe2638fab4c788f2b5444bd556bdd'
                         key: {
                             name: 'x_snc_dm_experim_product'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '6a62d4dd30b143adaa3c0978743ecc1c'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'product'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '721740976f814d739f1d92483d075d4e'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'number'
                         }
                     },
                     {
@@ -329,6 +538,91 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice'
+                        id: '89957a1ffdac49f3bf59841a0cb08268'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'state'
+                            value: 'fulfilled'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '93c5a6c11e5f4d929addb4b87ed793ff'
+                        key: {
+                            sys_ui_form: {
+                                id: 'eb67a31cf2754abd98d9a10efaf597ca'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '9c10f6ed9e904def8f22104b63ff97dd'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '9e5c7c2d5d144c3ea4eeaea2f8f7a72e'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'state'
+                            value: 'cancelled'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'a14363ace4bc48bfa22bd473a4e1d647'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'NULL'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'a415a0b3cf0c4fa6a00fe9ce764404fb'
                         key: {
@@ -359,6 +653,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_db_object'
+                        id: 'a853fa04b4ed4c8ebf730bcfd524926c'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'a8a37309326043f1970bf8a1882c9fc9'
                         key: {
@@ -382,6 +683,15 @@ declare global {
                     },
                     {
                         table: 'sys_documentation'
+                        id: 'aa29dc3b533d4d1881f18faf0023a1b6'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'order_date'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
                         id: 'aa83a8a41311412aa6954d84099f5655'
                         key: {
                             name: 'x_snc_dm_experim_product'
@@ -395,6 +705,14 @@ declare global {
                         key: {
                             name: 'x_snc_dm_experim_product'
                             element: 'category'
+                        }
+                    },
+                    {
+                        table: 'sys_choice_set'
+                        id: 'ae12cf15373b45df8aef81bb2a2cfbe4'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'state'
                         }
                     },
                     {
@@ -429,6 +747,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'b567a7774d424c43b24785c18be15fa3'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'order_date'
+                            position: '6'
+                        }
+                    },
+                    {
                         table: 'sys_db_object'
                         id: 'b608d8b3125443879a83e3b5b41a074d'
                         key: {
@@ -459,6 +799,58 @@ declare global {
                         }
                     },
                     {
+                        table: 'ua_table_licensing_config'
+                        id: 'cac6cde7bbc6446eb26658d1b3abb7b2'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'd4ecbc9d1caa429d920d887f863e485d'
+                        key: {
+                            sys_ui_section: {
+                                id: '414f67fb28f04868b156cae52c2bdebd'
+                                key: {
+                                    name: 'x_snc_dm_experim_order'
+                                    caption: 'Order'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '7'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'db0e0e639afa4714be642510646b454d'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'number'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: 'eb67a31cf2754abd98d9a10efaf597ca'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_ui_element'
                         id: 'f245d463577348daabdc7de435d40fed'
                         key: {
@@ -478,6 +870,17 @@ declare global {
                             }
                             element: '.split'
                             position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: 'fae676d7aa8d4bdda2f86eaddc661f49'
+                        key: {
+                            name: 'x_snc_dm_experim_order'
+                            element: 'state'
+                            value: 'open'
+                            language: 'en'
+                            dependent_value: 'NULL'
                         }
                     },
                 ]

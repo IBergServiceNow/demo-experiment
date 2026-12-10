@@ -13,7 +13,7 @@ import {
 
 export const x_snc_dm_experim_product = Table({
     name: 'x_snc_dm_experim_product',
-    label: 'Product',
+    label: 'Product demo',
     display: 'name',
     audit: true,
     extensible: true,

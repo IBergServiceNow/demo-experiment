@@ -17,6 +17,22 @@ declare global {
                         table: 'sys_script_client'
                         id: '55c976819b9f47469685fb14cc47cebc'
                     }
+                    demo_experiment_menu: {
+                        table: 'sys_app_application'
+                        id: '8f9f5af9b2d548d1987268d48e4c9f2d'
+                    }
+                    module_product_create: {
+                        table: 'sys_app_module'
+                        id: 'addc75c950e74ff6926255bba66bbd0b'
+                    }
+                    module_products: {
+                        table: 'sys_app_module'
+                        id: 'd394cfd6496b4e2cae7a00f99389a9ef'
+                    }
+                    module_products_active: {
+                        table: 'sys_app_module'
+                        id: 'b7bbc72d90b14f58b46926b025561179'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: 'b23898519f9e4b609acbbef377bbd9f6'
